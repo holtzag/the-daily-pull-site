@@ -2,11 +2,6 @@ name: Publish The Daily Pull beta
 
 on:
   workflow_dispatch:
-  schedule:
-    # 11:50 PM Pacific: 06:50 UTC during PDT, 07:50 UTC during PST.
-    # The timezone gate below ensures only the matching schedule deploys.
-    - cron: '50 6 * * *'
-    - cron: '50 7 * * *'
 
 permissions:
   contents: read
